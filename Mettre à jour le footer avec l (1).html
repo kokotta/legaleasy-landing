@@ -1,0 +1,711 @@
+<html lang="fr">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      window.FontAwesomeConfig = {
+        autoReplaceSvg: 'nest'
+      };
+    </script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"
+      crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap"
+      rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme:
+        {
+          extend:
+          {
+            fontFamily:
+            {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors:
+            {
+              primary: '#10b981',
+              secondary: '#059669',
+              accent: '#34d399',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      ::-webkit-scrollbar
+      {
+        display: none;
+      }
+    </style>
+    <style data-grapesjs-styles="true">
+      *
+      {
+        box-sizing: border-box;
+      }
+
+      body
+      {
+        margin: 0;
+      }
+
+      ::-webkit-scrollbar
+      {
+        display: none;
+      }
+
+      *
+      {
+        box-sizing: border-box;
+      }
+
+      body
+      {
+        margin-top: 0px;
+        margin-right: 0px;
+        margin-bottom: 0px;
+        margin-left: 0px;
+      }
+    </style>
+  </head>
+
+  <body class="font-sans antialiased bg-white">
+    <header id="header"
+      class="fixed w-full top-0 z-50 bg-white border-b border-gray-100 shadow-sm">
+      <nav class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+          <div class="flex items-center space-x-3">
+            <div
+              class="w-10 h-10 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-xl flex items-center justify-center shadow-md">
+              <i class="fa-solid fa-scale-balanced text-white text-lg"></i>
+            </div>
+            <div class="flex items-center space-x-2"><span
+                class="text-2xl font-bold text-gray-900">LegalEasy</span>
+              <div class="flex items-center bg-red-50 px-2 py-1 rounded-lg">
+                <span class="text-red-600 font-bold text-sm">🇲🇦</span><span
+                  class="text-red-600 font-semibold text-xs ml-1">Maroc</span>
+              </div>
+            </div>
+          </div>
+          <div class="hidden md:flex items-center space-x-8"><a
+              href="#fonctionnalites"
+              class="text-gray-600 hover:text-emerald-600 transition font-medium">Accueil</a><a
+              href="#comment-ca-marche"
+              class="text-gray-600 hover:text-emerald-600 transition font-medium">Services</a><a
+              href="#statuts"
+              class="text-gray-600 hover:text-emerald-600 transition font-medium">Tarifs</a><a
+              href="#tarifs"
+              class="text-gray-600 hover:text-emerald-600 transition font-medium">FAQ</a>
+          </div>
+          <div class="flex items-center"><button
+              class="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2.5 rounded-xl font-medium transition shadow-md hover:shadow-lg">
+              Pré-inscription gratuite
+            </button></div>
+        </div>
+      </nav>
+    </header>
+    <main id="main-content" class="pt-20">
+      <section id="hero-section"
+        class="h-[700px] bg-gradient-to-br from-emerald-50 via-white to-green-50 flex items-center">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 w-full">
+          <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+              <div class="inline-block"><span
+                  class="bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-semibold shadow-sm">🚀
+                  Lancement bientôt - 15% de réduction
+                </span></div>
+              <h1
+                class="text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
+                Créez votre entreprise au Maroc en
+                <span
+                  class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-green-600">
+                  quelques clics
+                </span>
+              </h1>
+              <p class="text-xl text-gray-600 leading-relaxed">
+                La plateforme tout-en-un pour créer votre auto-entreprise ou
+                SARL AU et gérer votre comptabilité en toute simplicité.
+              </p>
+              <div class="flex flex-col sm:flex-row gap-4"><button
+                  class="bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-4 rounded-xl font-semibold text-lg transition shadow-lg hover:shadow-xl">
+                  Pré-inscription gratuite
+                </button><button
+                  class="border-2 border-gray-300 hover:border-emerald-600 text-gray-700 hover:text-emerald-600 px-8 py-4 rounded-xl font-semibold text-lg transition">
+                  En savoir plus
+                </button></div>
+              <div class="flex items-center space-x-8 pt-4">
+                <div class="flex items-center space-x-2"><i
+                    class="fa-solid fa-check-circle text-emerald-500 text-xl"></i><span
+                    class="text-gray-700 font-medium">100% en ligne</span></div>
+                <div class="flex items-center space-x-2"><i
+                    class="fa-solid fa-check-circle text-emerald-500 text-xl"></i><span
+                    class="text-gray-700 font-medium">Rapide et sécurisé</span>
+                </div>
+                <div class="flex items-center space-x-2"><i
+                    class="fa-solid fa-check-circle text-emerald-500 text-xl"></i><span
+                    class="text-gray-700 font-medium">Support dédié</span></div>
+              </div>
+            </div>
+            <div class="relative hidden lg:block">
+              <div class="relative z-10 space-y-4">
+                <div
+                  class="bg-gradient-to-br from-emerald-100 to-emerald-50 rounded-2xl p-6 shadow-xl transform rotate-2 hover:rotate-0 transition-transform">
+                  <div class="flex items-start space-x-4">
+                    <div
+                      class="w-12 h-12 bg-emerald-500 rounded-xl flex items-center justify-center flex-shrink-0">
+                      <i
+                        class="fa-solid fa-check-double text-white text-xl"></i>
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-gray-900 text-lg mb-1">Statut
+                        créé facilement</h3>
+                      <p class="text-gray-600 text-sm">Auto-entrepreneur ou SARL
+                        AU, 100% en ligne</p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="bg-gradient-to-br from-green-100 to-emerald-50 rounded-2xl p-6 shadow-xl transform -rotate-2 hover:rotate-0 transition-transform">
+                  <div class="flex items-start space-x-4">
+                    <div
+                      class="w-12 h-12 bg-green-600 rounded-xl flex items-center justify-center flex-shrink-0">
+                      <i class="fa-solid fa-briefcase text-white text-xl"></i>
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-gray-900 text-lg mb-1">
+                        Formalités gérées</h3>
+                      <p class="text-gray-600 text-sm">OMPIC, RC, ICE &amp; IF
+                        pris en charge</p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="bg-gradient-to-br from-gray-100 to-emerald-50 rounded-2xl p-6 shadow-xl transform rotate-1 hover:rotate-0 transition-transform">
+                  <div class="flex items-start space-x-4">
+                    <div
+                      class="w-12 h-12 bg-emerald-600 rounded-xl flex items-center justify-center flex-shrink-0">
+                      <i
+                        class="fa-solid fa-file-contract text-white text-xl"></i>
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-gray-900 text-lg mb-1">Documents
+                        légaux conformes</h3>
+                      <p class="text-gray-600 text-sm">Statuts et dossiers
+                        générés automatiquement</p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="bg-gradient-to-br from-slate-100 to-emerald-50 rounded-2xl p-6 shadow-xl transform -rotate-1 hover:rotate-0 transition-transform">
+                  <div class="flex items-start space-x-4">
+                    <div
+                      class="w-12 h-12 bg-emerald-700 rounded-xl flex items-center justify-center flex-shrink-0">
+                      <i class="fa-solid fa-calculator text-white text-xl"></i>
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-gray-900 text-lg mb-1">Gestion
+                        comptable optionnelle</h3>
+                      <p class="text-gray-600 text-sm mb-2">Service assuré avec
+                        un expert-comptable inscrit à l'Ordre</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="absolute -bottom-6 -right-6 w-72 h-72 bg-emerald-200 rounded-full opacity-20 blur-3xl">
+              </div>
+              <div
+                class="absolute -top-6 -left-6 w-72 h-72 bg-green-200 rounded-full opacity-20 blur-3xl">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="stats-section" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center mb-16">
+            <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+              +95 235 entreprises créées en 2024 au Maroc
+            </h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+              Selon l'OMPIC, le Maroc est en pleine digitalisation, profitez-en
+              pour créer la vôtre plus simplement.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+            <div id="feature-card-1"
+              class="bg-white rounded-2xl p-8 text-center shadow-md hover:shadow-xl transition-all duration-300">
+              <div class="mb-6 inline-block">
+                <div
+                  class="w-16 h-16 bg-emerald-50 rounded-2xl flex items-center justify-center shadow-sm">
+                  <i class="fa-solid fa-desktop text-emerald-600 text-2xl"></i>
+                </div>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 mb-3">Démarches 100% en
+                ligne</h3>
+              <p class="text-gray-600 leading-relaxed">Tout depuis chez vous,
+                sans déplacement</p>
+            </div>
+            <div id="feature-card-2"
+              class="bg-white rounded-2xl p-8 text-center shadow-md hover:shadow-xl transition-all duration-300">
+              <div class="mb-6 inline-block">
+                <div
+                  class="w-16 h-16 bg-emerald-50 rounded-2xl flex items-center justify-center shadow-sm">
+                  <i
+                    class="fa-solid fa-shield-halved text-emerald-600 text-2xl"></i>
+                </div>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 mb-3">Conforme OMPIC et
+                DGI</h3>
+              <p class="text-gray-600 leading-relaxed">Respect total des normes
+                en vigeur</p>
+            </div>
+            <div id="feature-card-3"
+              class="bg-white rounded-2xl p-8 text-center shadow-md hover:shadow-xl transition-all duration-300">
+              <div class="mb-6 inline-block">
+                <div
+                  class="w-16 h-16 bg-emerald-50 rounded-2xl flex items-center justify-center shadow-sm">
+                  <i class="fa-solid fa-headset text-emerald-600 text-2xl"></i>
+                </div>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 mb-3">Support humain
+                7j/7</h3>
+              <p class="text-gray-600 leading-relaxed">Une équipe disponible
+                pour vous accompagner</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="comment-ca-marche" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold text-gray-900 mb-4">Comment ça marche
+              ?</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">Un processus
+              simple en 4 étapes</p>
+          </div>
+          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div id="step-1"
+              class="bg-white rounded-2xl p-8 text-center shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100">
+              <div class="flex flex-col items-center space-y-4 mb-6">
+                <div
+                  class="w-16 h-16 bg-emerald-100 rounded-2xl flex items-center justify-center shadow-sm">
+                  <span class="text-2xl font-bold text-emerald-600">1</span>
+                </div>
+                <div
+                  class="w-12 h-12 bg-emerald-50 rounded-xl flex items-center justify-center">
+                  <i
+                    class="fa-solid fa-file-lines text-emerald-600 text-xl"></i>
+                </div>
+              </div>
+              <h3 class="text-lg font-bold text-gray-900 mb-3">Remplissez le
+                formulaire</h3>
+              <p class="text-gray-600 leading-relaxed text-sm">On collecte
+                uniquement les informations essentielles.</p>
+            </div>
+            <div id="step-2"
+              class="bg-white rounded-2xl p-8 text-center shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100">
+              <div class="flex flex-col items-center space-y-4 mb-6">
+                <div
+                  class="w-16 h-16 bg-emerald-100 rounded-2xl flex items-center justify-center shadow-sm">
+                  <span class="text-2xl font-bold text-emerald-600">2</span>
+                </div>
+                <div
+                  class="w-12 h-12 bg-emerald-50 rounded-xl flex items-center justify-center">
+                  <i class="fa-solid fa-upload text-emerald-600 text-xl"></i>
+                </div>
+              </div>
+              <h3 class="text-lg font-bold text-gray-900 mb-3">Envoyez vos
+                documents</h3>
+              <p class="text-gray-600 leading-relaxed text-sm">Nous vérifions la
+                conformité en 24h.</p>
+            </div>
+            <div id="step-3"
+              class="bg-white rounded-2xl p-8 text-center shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100">
+              <div class="flex flex-col items-center space-y-4 mb-6">
+                <div
+                  class="w-16 h-16 bg-emerald-100 rounded-2xl flex items-center justify-center shadow-sm">
+                  <span class="text-2xl font-bold text-emerald-600">3</span>
+                </div>
+                <div
+                  class="w-12 h-12 bg-emerald-50 rounded-xl flex items-center justify-center">
+                  <i class="fa-solid fa-gears text-emerald-600 text-xl"></i>
+                </div>
+              </div>
+              <h3 class="text-lg font-bold text-gray-900 mb-3">Nous gérons
+                toutes les démarches</h3>
+              <p class="text-gray-600 leading-relaxed text-sm">OMPIC, RC, ICE,
+                IF : on s'occupe de tout.</p>
+            </div>
+            <div id="step-4"
+              class="bg-white rounded-2xl p-8 text-center shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100">
+              <div class="flex flex-col items-center space-y-4 mb-6">
+                <div
+                  class="w-16 h-16 bg-emerald-100 rounded-2xl flex items-center justify-center shadow-sm">
+                  <span class="text-2xl font-bold text-emerald-600">4</span>
+                </div>
+                <div
+                  class="w-12 h-12 bg-emerald-50 rounded-xl flex items-center justify-center">
+                  <i
+                    class="fa-solid fa-check-double text-emerald-600 text-xl"></i>
+                </div>
+              </div>
+              <h3 class="text-lg font-bold text-gray-900 mb-3">Recevez vos
+                documents</h3>
+              <p class="text-gray-600 leading-relaxed text-sm">Votre entreprise
+                est créée, vous recevez tous les documents officiels</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="pourquoi-legaleasy" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center mb-16">
+            <h2 class="text-4xl lg:text-5xl font-bold text-gray-900">Pourquoi
+              LegalEasy ?</h2>
+          </div>
+          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+            <div id="feature-demarches" class="text-center">
+              <div
+                class="mx-auto mb-6 w-20 h-20 bg-emerald-50 rounded-full flex items-center justify-center">
+                <div
+                  class="w-12 h-12 bg-emerald-500 rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-times text-white text-xl"></i></div>
+              </div>
+              <h3 class="text-2xl font-bold text-gray-900 mb-4">Fini les
+                démarches compliquées</h3>
+              <p class="text-gray-600 leading-relaxed max-w-xs mx-auto">Plus
+                besoin de vous perdre dans les procédures administratives. Nous
+                simplifions tout pour vous.</p>
+            </div>
+            <div id="feature-accompagnement" class="text-center">
+              <div
+                class="mx-auto mb-6 w-20 h-20 bg-emerald-50 rounded-full flex items-center justify-center">
+                <div
+                  class="w-12 h-12 bg-emerald-500 rounded-full flex items-center justify-center">
+                  <i
+                    class="fa-solid fa-handshake-simple text-white text-xl"></i>
+                </div>
+              </div>
+              <h3 class="text-2xl font-bold text-gray-900 mb-4">Accompagnement
+                complet jusqu'à l'obtention du statut officiel</h3>
+              <p class="text-gray-600 leading-relaxed max-w-xs mx-auto">De la
+                création à la réception de vos documents, nous sommes à vos
+                côtés à chaque étape.</p>
+            </div>
+            <div id="feature-suivi" class="text-center">
+              <div
+                class="mx-auto mb-6 w-20 h-20 bg-emerald-50 rounded-full flex items-center justify-center">
+                <div
+                  class="w-12 h-12 bg-emerald-500 rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-chart-line text-white text-xl"></i>
+                </div>
+              </div>
+              <h3 class="text-2xl font-bold text-gray-900 mb-4">Suivi en temps
+                réel</h3>
+              <p class="text-gray-600 leading-relaxed max-w-xs mx-auto">Suivez
+                l'avancement de votre dossier à tout moment grâce à notre
+                tableau de bord intuitif.</p>
+            </div>
+            <div id="feature-transparence" class="text-center">
+              <div
+                class="mx-auto mb-6 w-20 h-20 bg-emerald-50 rounded-full flex items-center justify-center">
+                <div
+                  class="w-12 h-12 bg-emerald-500 rounded-full flex items-center justify-center">
+                  <i class="fa-solid fa-wallet text-white text-xl"></i></div>
+              </div>
+              <h3 class="text-2xl font-bold text-gray-900 mb-4">Economique</h3>
+              <p class="text-gray-600 leading-relaxed max-w-xs mx-auto">Un
+                accompagnement professionnel à un prix juste.<br
+                  data-start="762" data-end="765">
+                Sans frais cachés, ni dépenses inutiles.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="quel-statut" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold text-gray-900 mb-4">Quel statut vous
+              convient le mieux ?</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">Choisissez le
+              statut juridique adapté à votre projet entrepreneurial</p>
+          </div>
+          <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            <div
+              class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition border-2 border-transparent hover:border-emerald-500">
+              <div class="flex items-center justify-between mb-6">
+                <div
+                  class="w-16 h-16 bg-emerald-100 rounded-xl flex items-center justify-center">
+                  <i class="fa-solid fa-user text-emerald-600 text-2xl"></i>
+                </div>
+              </div>
+              <h3 class="text-2xl font-bold text-gray-900 mb-3">
+                Auto-Entrepreneur</h3>
+              <p class="text-gray-600 mb-6">Idéal pour démarrer rapidement avec
+                un minimum de formalités</p>
+              <div class="space-y-4 mb-8">
+                <div class="flex items-start"><i
+                    class="fa-solid fa-circle-check text-emerald-500 mt-1 mr-3"></i>
+                  <div>
+                    <div class="font-semibold text-gray-900">Création simplifiée
+                    </div>
+                    <div class="text-sm text-gray-600">Idéal pour freelances,
+                      artisans, consultants</div>
+                  </div>
+                </div>
+                <div class="flex items-start"><i
+                    class="fa-solid fa-circle-check text-emerald-500 mt-1 mr-3"></i>
+                  <div>
+                    <div class="font-semibold text-gray-900">Charges réduites
+                    </div>
+                    <div class="text-sm text-gray-600">Cotisations
+                      proportionnelles au CA</div>
+                  </div>
+                </div>
+                <div class="flex items-start"><i
+                    class="fa-solid fa-circle-check text-emerald-500 mt-1 mr-3"></i>
+                  <div>
+                    <div class="font-semibold text-gray-900">Comptabilité
+                      simplifiée</div>
+                    <div class="text-sm text-gray-600">Gestion administrative
+                      allégée</div>
+                  </div>
+                </div>
+                <div class="flex items-start"><i
+                    class="fa-solid fa-circle-check text-emerald-500 mt-1 mr-3"></i>
+                  <div>
+                    <div class="font-semibold text-gray-900">Chiffre d'affaires
+                      limité</div>
+                    <div class="text-sm text-gray-600">CA limité selon le
+                      cas&nbsp;</div>
+                  </div>
+                </div>
+              </div><button
+                class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-3 rounded-lg font-semibold transition">990
+                MAD</button>
+            </div>
+            <div
+              class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-xl transition border-2 border-transparent hover:border-emerald-600">
+              <div class="flex items-center justify-between mb-6">
+                <div
+                  class="w-16 h-16 bg-emerald-100 rounded-xl flex items-center justify-center">
+                  <i class="fa-solid fa-building text-emerald-600 text-2xl"></i>
+                </div>
+              </div>
+              <h3 class="text-2xl font-bold text-gray-900 mb-3">SARL AU</h3>
+              <p class="text-gray-600 mb-6">Pour les projets avec des ambitions
+                de croissance</p>
+              <div class="space-y-4 mb-8">
+                <div class="flex items-start"><i
+                    class="fa-solid fa-circle-check text-emerald-500 mt-1 mr-3"></i>
+                  <div>
+                    <div class="font-semibold text-gray-900">Crédibilité
+                      renforcée</div>
+                    <div class="text-sm text-gray-600">Structure juridique
+                      solide</div>
+                  </div>
+                </div>
+                <div class="flex items-start"><i
+                    class="fa-solid fa-circle-check text-emerald-500 mt-1 mr-3"></i>
+                  <div>
+                    <div class="font-semibold text-gray-900">Protection du
+                      patrimoine</div>
+                    <div class="text-sm text-gray-600">Responsabilité limitée
+                      aux apports</div>
+                  </div>
+                </div>
+                <div class="flex items-start"><i
+                    class="fa-solid fa-circle-check text-emerald-500 mt-1 mr-3"></i>
+                  <div>
+                    <div class="font-semibold text-gray-900">Sans limite de CA
+                    </div>
+                    <div class="text-sm text-gray-600">Aucun plafond de chiffre
+                      d'affaires</div>
+                  </div>
+                </div>
+                <div class="flex items-start"><i
+                    class="fa-solid fa-circle-check text-emerald-500 mt-1 mr-3"></i>
+                  <div>
+                    <div class="font-semibold text-gray-900">Évolution possible
+                    </div>
+                    <div class="text-sm text-gray-600">Ajout d'associés facilité
+                    </div>
+                  </div>
+                </div>
+              </div><button
+                class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-3 rounded-lg font-semibold transition">2500
+                MAD</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="tarifs" class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-6 lg:px-8">
+          <div
+            class="bg-gradient-to-r from-[#25D366] to-[#128C7E] rounded-2xl shadow-2xl p-8 md:p-12">
+            <div
+              class="flex flex-col md:flex-row items-center justify-between gap-8">
+              <div class="flex items-center gap-6">
+                <div
+                  class="flex-shrink-0 w-20 h-20 bg-white rounded-full flex items-center justify-center">
+                  <i class="fa-brands fa-whatsapp text-5xl text-[#25D366]"></i>
+                </div>
+                <div>
+                  <h2 class="text-2xl md:text-3xl font-bold text-white">Une
+                    question ? Contactez-nous sur WhatsApp</h2>
+                  <p class="text-white/90 text-lg mt-1">Réponse rapide garantie
+                  </p>
+                </div>
+              </div>
+              <div class="flex-shrink-0"><a href="#"
+                  class="inline-flex items-center justify-center px-8 py-4 bg-white text-[#128C7E] font-bold text-lg rounded-xl shadow-md hover:bg-gray-100 transition-transform transform hover:scale-105"><i
+                    class="fa-brands fa-whatsapp text-2xl mr-3"></i>
+                  Discuter maintenant
+                </a></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="liste-attente"
+        class="py-24 bg-gradient-to-br from-emerald-700 to-emerald-900">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center">
+          <div class="mb-8"><span
+              class="bg-white/20 text-white px-4 py-2 rounded-full text-sm font-semibold">🎉
+              Offre de lancement</span></div>
+          <h2 class="text-4xl lg:text-5xl font-bold text-white mb-6">Rejoignez
+            la liste d'attente &amp; recevez -15% au lancement
+          </h2>
+          <p class="text-xl text-emerald-100 mb-12 max-w-2xl mx-auto">Soyez
+            parmi les premiers à bénéficier de notre plateforme et
+            profitez d'une réduction exclusive de 15% sur tous nos services.
+          </p>
+          <div class="bg-white rounded-2xl p-8 shadow-2xl max-w-2xl mx-auto">
+            <form class="space-y-4">
+              <div class="grid md:grid-cols-2 gap-4"><input type="text"
+                  placeholder="Prénom"
+                  class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none transition"><input
+                  type="text" placeholder="Nom"
+                  class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none transition">
+              </div><input type="email" placeholder="Email professionnel"
+                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none transition"><input
+                type="tel" placeholder="Téléphone"
+                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none transition"><select
+                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none transition text-gray-700">
+                <option value="">Statut souhaité</option>
+                <option value="auto">Auto-Entrepreneur</option>
+                <option value="sarl">SARL AU</option>
+                <option value="autre">Autre</option>
+              </select><button type="submit"
+                class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-4 rounded-lg font-semibold text-lg transition shadow-lg hover:shadow-xl">
+                Rejoindre la liste d'attente
+              </button>
+            </form>
+            <p class="text-sm text-gray-600 mt-4"><i
+                class="fa-solid fa-lock mr-1"></i>
+              Vos données sont sécurisées et ne seront jamais partagées
+            </p>
+          </div>
+          <div
+            class="mt-12 flex items-center justify-center space-x-8 text-white">
+            <div class="flex items-center space-x-2"><i
+                class="fa-solid fa-users text-2xl"></i><span
+                class="font-semibold">500+ inscrits</span></div>
+            <div class="flex items-center space-x-2"><i
+                class="fa-solid fa-clock text-2xl"></i><span
+                class="font-semibold">Lancement imminent</span></div>
+            <div class="flex items-center space-x-2"><i
+                class="fa-solid fa-gift text-2xl"></i><span
+                class="font-semibold">-15% garanti</span></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="footer" class="bg-gray-900 text-gray-300 py-16">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="grid md:grid-cols-4 gap-8 mb-12">
+          <div>
+            <div class="flex items-center space-x-3 mb-4">
+              <div
+                class="w-10 h-10 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-xl flex items-center justify-center shadow-md">
+                <i class="fa-solid fa-scale-balanced text-white text-lg"></i>
+              </div>
+              <div class="flex items-center space-x-2"><span
+                  class="text-2xl font-bold text-white">LegalEasy</span>
+                <div class="flex items-center bg-red-50 px-2 py-1 rounded-lg">
+                  <span class="text-red-600 font-bold text-sm">🇲🇦</span><span
+                    class="text-red-600 font-semibold text-xs ml-1">Maroc</span>
+                </div>
+              </div>
+            </div>
+            <p class="text-gray-400 mb-4">La plateforme tout-en-un pour créer et
+              gérer votre entreprise au Maroc.</p>
+            <div class="flex space-x-4"><a href="#"
+                class="text-gray-400 hover:text-emerald-500 transition"><i
+                  class="fa-brands fa-facebook text-xl"></i></a><a href="#"
+                class="text-gray-400 hover:text-emerald-500 transition"><i
+                  class="fa-brands fa-twitter text-xl"></i></a><a href="#"
+                class="text-gray-400 hover:text-emerald-500 transition"><i
+                  class="fa-brands fa-linkedin text-xl"></i></a><a href="#"
+                class="text-gray-400 hover:text-emerald-500 transition"><i
+                  class="fa-brands fa-instagram text-xl"></i></a></div>
+          </div>
+          <div>
+            <h4 class="text-white font-semibold mb-4">Navigation</h4>
+            <ul class="space-y-2">
+              <li><a href="#"
+                  class="hover:text-emerald-500 transition">Accueil</a></li>
+              <li><a href="#"
+                  class="hover:text-emerald-500 transition">Services</a></li>
+              <li><a href="#"
+                  class="hover:text-emerald-500 transition">Tarifs</a></li>
+              <li><a href="#" class="hover:text-emerald-500 transition">FAQ</a>
+              </li>
+              <li><a href="#"
+                  class="hover:text-emerald-500 transition">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-white font-semibold mb-4">Nos Services</h4>
+            <ul class="space-y-2">
+              <li><a href="#"
+                  class="hover:text-emerald-500 transition">Auto-entrepreneur</a>
+              </li>
+              <li><a href="#" class="hover:text-emerald-500 transition">SARL
+                  AU</a></li>
+              <li><a href="#" class="hover:text-emerald-500 transition">Gestion
+                  comptable</a></li>
+              <li><a href="#"
+                  class="hover:text-emerald-500 transition">Accompagnement</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-white font-semibold mb-4">Légal</h4>
+            <ul class="space-y-2">
+              <li><a href="#" class="hover:text-emerald-500 transition">Mentions
+                  légales</a></li>
+              <li><a href="#" class="hover:text-emerald-500 transition">CGU</a>
+              </li>
+              <li><a href="#"
+                  class="hover:text-emerald-500 transition">Confidentialité</a>
+              </li>
+              <li><a href="#"
+                  class="hover:text-emerald-500 transition">Cookies</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+          <p>© 2025 LegalEasy. Tous droits réservés.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+
+</html>
